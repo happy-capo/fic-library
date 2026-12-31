@@ -428,7 +428,7 @@ window.FICS = [
         characters: ["Usagiyama Rumi (Miruko)","Toga Himiko","Uraraka Ochako","Hakamata Tsunagu (Best Jeanist)"],
         tags: ["Alternate Universe - Tattoo Parlour / Flower Shop", "Getting Together", "Idiots in Love", "Humour"],
         rating: "T", status: "complete", length: "~7500 words", chapters: "oneshot!",
-        blurb: "When Takami Keigo's ex walks into his flower shop for a wedding consultation, Keigo is pretty sure his day can't get any worse. Then he gets himself invited to the wedding.<br/>At least his boyfriend will be there as his plus one. Todoroki Touya, the tattoo artist next door, is a perfect date.<br/>There's just one problem.<br/>They're not dating yet.",
+        blurb: "When Takami Keigo's ex walks into his flower shop for a wedding consultation, Keigo is pretty sure his day can't get any worse. Then he gets himself invited to the wedding.<br/><br/>At least his boyfriend will be there as his plus one. Todoroki Touya, the tattoo artist next door, is a perfect date.<br/><br/>There's just one problem.<br/><br/>They're not dating yet.",
     },
     {
         id: "total-catch",
@@ -439,6 +439,6 @@ window.FICS = [
         characters: ["Yamada Hizashi (Present Mic)", "Kayama Nemuri (Midnight)", "Yagi Toshinori (All Might)", "Class 1-A"],
         tags: ["Christmas", "Getting Together", "Fluff and Humour", "Matchmaking"],
         rating: "G", status: "complete", length: "~3000 words", chapters: "oneshot!",
-        blurb: "Shouta unfolds the slip of paper, reads the name, and immediately folds it back up. \"Give me a different name.\"<br/>\"What do you mean, a different name? I already told you, this is the only person left!\"<br/>\"I don't care, give me someone else,\" Shouta scowls, tucking his chin into his capture weapon to hide the heat creeping up his neck.\"Swap with me.\"<br/>\"I don't wanna swap!\"",
+        blurb: "Shouta unfolds the slip of paper, reads the name, and immediately folds it back up. \"Give me a different name.\"<br/><br/>\"What do you mean, a different name? I already told you, this is the only person left!\"<br/><br/>\"I don't care, give me someone else,\" Shouta scowls, tucking his chin into his capture weapon to hide the heat creeping up his neck.\"Swap with me.\"<br/><br/>\"I don't wanna swap!\"",
     }
 ];
